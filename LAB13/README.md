@@ -4,6 +4,7 @@
 - Họ tên: **Trần Trung Hiếu**
 - MSSV: **1150080052**
 - Môn học: An toàn và bảo mật thông tin
+- Link YouTube : https://youtu.be/Gi--aOTerSQ
 
 ## Nội dung
 | Bài | Form / lớp | Mô tả |
